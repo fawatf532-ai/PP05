@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Доставка и инструменты — ТБМ</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/shop-tools.css">
+    </head>
+    <body>
+        <main class="layout-container">
+            <p><a href="index.html">Главная</a> · <a href="listing.html">Каталог</a> · <a href="cart.html">Корзина</a></p>
+            <h1>Покупателям</h1>
+            <section class="shop-tools">
+                <h2>Калькулятор доставки</h2>
+                <div class="shop-tools__fields">
+                    <label>Зона<select id="zone"><option value="500">Город</option><option value="1200">Пригород</option><option value="2500">Регион</option></select></label>
+                    <label>Вес, кг<input id="weight" type="number" min="0" value="20"></label>
+                    <label>Длина, см<input id="length" type="number" min="0" value="100"></label>
+                    <label>Ширина, см<input id="width" type="number" min="0" value="50"></label>
+                    <label>Высота, см<input id="height" type="number" min="0" value="30"></label>
+                </div>
+                <p id="delivery-result" role="status"></p>
+                <p>Пример расчёта: базовая зона + 10 ₽/кг + 500 ₽ за объём от 0,5 м³. Тарифы демонстрационные.</p>
+            </section>
+            <section class="shop-tools">
+                <h2>Расход блоков</h2>
+                <div class="shop-tools__fields">
+                    <label>Площадь стены, м²<input id="area" type="number" min="0" value="20"></label>
+                    <label>Длина блока, см<input id="block-l" type="number" min="1" value="40"></label>
+                    <label>Высота блока, см<input id="block-h" type="number" min="1" value="20"></label>
+                    <label>Запас, %<input id="reserve" type="number" min="0" value="5"></label>
+                </div>
+                <p id="blocks-result" role="status"></p>
+            </section>
+            <section class="shop-tools">
+                <h2>Оптовые закупки</h2>
+                <p>Для демонстрации оптовая цена в подборе на 10% ниже розничной. Для реального магазина статус оптовика должен подтверждаться сервером.</p>
+                <a href="account.html">Личный кабинет</a>
+            </section>
+            <section class="shop-tools">
+                <h2>Советы по материалам</h2>
+                <details><summary>Как выбрать монтажную пену</summary><p>Проверьте температурный диапазон применения, объём шва и требования к защите от ультрафиолета.</p></details>
+                <details><summary>Подбор оконного уплотнителя</summary><p>Сверьте форму паза и сечение уплотнителя с образцом перед заказом.</p></details>
+            </section>
+            <section class="shop-tools">
+                <h2>Объекты и отзывы</h2>
+                <p>Демонстрационный раздел. Здесь будут опубликованы подтверждённые объекты и отзывы клиентов.</p>
+                <form id="review"><label>Ваш отзыв<input required maxlength="500" id="review-text"></label><button type="submit">Сохранить на устройстве</button></form>
+                <div id="reviews"></div>
+            </section>
+        </main>
+        <script src="js/buyers.js"></script>
+    </body>
+</html>

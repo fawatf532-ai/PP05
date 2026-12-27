@@ -1,0 +1,151 @@
+/* Единый поиск по каталогу */
+.site-search {
+    position: relative;
+    z-index: 20;
+}
+
+.site-search__suggestions {
+    position: absolute;
+    z-index: 1000;
+    top: calc(100% + 8px);
+    left: 0;
+    width: 100%;
+    max-height: min(390px, 70vh);
+    overflow-y: auto;
+    padding: 6px;
+    border: 1px solid #d5e6e6;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .16);
+}
+
+.site-search__suggestions[hidden] {
+    display: none;
+}
+
+.site-search__option {
+    display: flex;
+    width: 100%;
+    min-height: 48px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 9px 11px;
+    border: 0;
+    border-radius: 9px;
+    background: #fff;
+    color: #222;
+    text-align: left;
+    cursor: pointer;
+}
+
+.site-search__option:hover,
+.site-search__option.is-active,
+.site-search__option:focus-visible {
+    outline: none;
+    background: #edf8f8;
+}
+
+.site-search__option-text {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.site-search__option-label {
+    overflow: hidden;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.25;
+    text-overflow: ellipsis;
+}
+
+.site-search__option-label mark {
+    padding: 0;
+    background: transparent;
+    color: #078f95;
+}
+
+.site-search__option-detail {
+    overflow: hidden;
+    color: #777;
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 1.25;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.site-search__option-type {
+    flex: 0 0 auto;
+    color: #078f95;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.site-search__empty {
+    padding: 14px 12px;
+    color: #666;
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+@media (max-width: 800px) {
+    .site-search {
+        position: absolute;
+        top: 55px;
+        left: 92px;
+        z-index: 30;
+        display: flex;
+        width: calc(100% - 154px);
+        max-width: none;
+        min-width: 0;
+        height: 20px;
+        margin: 0;
+        padding: 0 9px;
+        align-items: center;
+        gap: 5px;
+        border-radius: 12px;
+        background: #dedede;
+        box-sizing: border-box;
+    }
+
+    .site-search__suggestions {
+        top: calc(100% + 6px);
+        max-height: 55vh;
+        border-radius: 11px;
+    }
+
+    .site-search__option {
+        min-height: 42px;
+        padding: 8px;
+    }
+
+    .site-search__option-label {
+        font-size: 12px;
+    }
+
+    .site-search__option-detail,
+    .site-search__option-type {
+        font-size: 9px;
+    }
+}
+
+.listing-empty {
+    grid-column: 1 / -1;
+    margin: 20px 0;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+    .site-search {
+        left: 56px;
+        width: calc(100% - 100px);
+        height: 17px;
+        padding: 0 7px;
+        gap: 4px;
+    }
+}

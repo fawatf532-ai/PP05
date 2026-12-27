@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>ТБМ — Портал для производств</title>
+        <link rel="stylesheet" href="css/portal.css">
+    </head>
+    <body>
+        <header class="portal-header">
+            <a href="index.html"><img src="assets/logo-tbm-teal.svg" alt="ТБМ"></a>
+            <nav aria-label="Разделы портала">
+                <a href="#catalog">Подбор</a>
+                <a href="#documents">Документация</a>
+                <a href="#solutions">Решения</a>
+                <a href="#requests">Заявки</a>
+                <a href="account.html">Личный кабинет</a>
+            </nav>
+        </header>
+        <main class="portal">
+            <section class="portal__hero">
+                <div>
+                    <p>Портал для производственных компаний</p>
+                    <h1>Комплектующие для вашего производства</h1>
+                    <p>Подберите продукцию, изучите документацию и сформируйте заявку на оптовую поставку.</p>
+                    <a class="portal__button" href="#catalog">Подобрать комплектующие</a>
+                </div>
+                <img src="assets/hero-kitchen.webp" alt="Кухонная мебель">
+            </section>
+            <section id="catalog">
+                <h2>Профессиональный подбор</h2>
+                <div class="portal__filters">
+                    <label>Направление<select id="portal-direction"></select></label>
+                    <label>Система / профиль<select id="portal-system"></select></label>
+                    <label>Поиск по названию<input id="portal-search" placeholder="Например, петли"></label>
+                </div>
+                <div id="portal-results" class="portal__grid"></div>
+            </section>
+            <section id="documents">
+                <h2>Техническая документация</h2>
+                <p>Демонстрационные файлы для проверки интерфейса. Не использовать для монтажа.</p>
+                <div class="portal__links">
+                    <a href="docs/example.pdf" download>Пример технического листа · PDF</a>
+                    <a href="docs/example.dxf" download>Пример чертежа · DXF</a>
+                    <a href="docs/instruction.html">Инструкция по подбору</a>
+                </div>
+            </section>
+            <section id="solutions">
+                <h2>Решения для производства</h2>
+                <details><summary>Как подобрать оконную фурнитуру</summary><p>Уточните материал профиля, размеры и массу створки. Проверьте совместимость элементов по документации производителя.</p></details>
+                <details><summary>Комплектование мебельного производства</summary><p>Составьте перечень корпусов и фасадов, определите типы петель и направляющих и передайте объёмы в заявке.</p></details>
+            </section>
+            <section id="requests">
+                <h2>Заявка на оптовую поставку</h2>
+                <form id="portal-request" class="portal__form">
+                    <label>Компания<input name="company" required></label>
+                    <label>Рабочий email<input name="email" type="email" required></label>
+                    <label>Продукция и объём<textarea name="items" required rows="3"></textarea></label>
+                    <button class="portal__button" type="submit">Сохранить заявку</button>
+                </form>
+                <p id="portal-status" role="status"></p>
+                <h3>История заявок на этом устройстве</h3>
+                <div id="portal-history"></div>
+            </section>
+        </main>
+        <footer class="portal-footer">ТБМ · Демонстрационный B2B-портал · <a href="index.html">Главная</a>    <div class="layout-container"><a href="buyers.html">Покупателям: доставка, калькуляторы и советы</a></div>
+  </footer>
+        <script src="js/listing-data.js"></script>
+        <script src="js/portal.js"></script>
+    </body>
+</html>

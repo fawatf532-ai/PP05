@@ -1,0 +1,21 @@
+.category-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0 30px
+}
+.category-links a {
+    padding: 12px 20px;
+    border: 1px solid #009b91;
+    border-radius: 8px;
+    color: #007c76;
+    text-decoration: none
+}
+.category-links a:hover {
+    background: #e5f5f3
+}
+.category-heading {
+    grid-column: 1/-1;
+    margin: 20px 0 0;
+    font-size: 22px
+}

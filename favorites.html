@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Избранное — ТБМ
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+  <link href="css/account.css" rel="stylesheet"/>
+   <link href="css/search.css" rel="stylesheet"/>
+ </head>
+ <body class="account-layout">
+  <header class="site-header">
+   <div class="site-header__topline">
+    <div class="layout-container site-header__topline-inner">
+     <div class="site-header__location">
+      <img alt="" class="site-header__location-icon" src="assets/near_me.svg"/>
+      <span>
+       Место нахождение
+      </span>
+     </div>
+     <nav aria-label="Сервисная навигация" class="site-header__top-links">
+      <a href="#payment">
+       Оплата
+      </a>
+      <a href="#delivery">
+       Доставка
+      </a>
+      <a href="#return">
+       Возврат
+      </a>
+      <a href="#contacts">
+       Контакты
+      </a>
+      <a href="#contact-us">
+       Связаться с нами⌄
+      </a>
+     </nav>
+    </div>
+   </div>
+   <div class="layout-container site-header__main">
+    <a href="index.html">
+     <span class="site-header__logo">
+      <img alt="" class="site-header__logo-symbol" src="assets/logo-tbm-teal.svg"/>
+      <img alt="ТБМ" class="site-header__logo-wordmark" src="assets/text-tbm-teal.svg"/>
+     </span>
+    </a>
+    <form class="site-search" action="listing.html" method="get" role="search" autocomplete="off">
+     <img src="assets/search.svg" alt="" aria-hidden="true"/>
+     <input type="search" name="q" placeholder="Поиск товаров и категорий" aria-label="Поиск товаров и категорий" aria-autocomplete="list" aria-controls="site-search-suggestions" aria-expanded="false" autocomplete="off"/>
+     <div class="site-search__suggestions" id="site-search-suggestions" role="listbox" aria-label="Подсказки поиска" hidden></div>
+    </form>
+    <div class="site-header__contact">
+     <b>
+      <img alt="" class="site-header__phone-icon" src="assets/Call.svg"/>
+      8 (495) 995 40 39
+     </b>
+     <small>
+      Пн–Пт: с 9:00 до 18:00
+     </small>
+    </div>
+    <div aria-label="Избранное" class="site-header__action site-header__action--favorite" data-favorites="" role="link" tabindex="0">
+     <img alt="Избранное" src="assets/Heart.svg"/>
+     <sup>
+      0
+     </sup>
+    </div>
+    <div aria-label="Корзина" class="site-header__action site-header__action--cart" data-cart="" role="link" tabindex="0">
+     <img alt="Корзина" src="assets/Buy.svg"/>
+     <sup>
+      0
+     </sup>
+    </div>
+    <button class="site-header__login" data-auth="" type="button">
+     <img alt="" src="assets/Profile.svg"/>
+     Войти
+    </button>
+   </div>
+   <nav class="layout-container site-header__nav">
+    <a class="site-header__nav-link" href="category-1.html">
+     Оконные
+     <br/>
+     комплектующие
+    </a>
+    <a class="site-header__nav-link" href="category-2.html">
+     Мебельные
+     <br/>
+     комплектующие
+    </a>
+    <a class="site-header__nav-link" href="category-3.html">
+     Дверные
+     <br/>
+     комплектующие
+    </a>
+    <a class="site-header__nav-link" href="category-4.html">
+     Лакокрасочные
+     <br/>
+     материалы
+    </a>
+    <a class="site-header__nav-link" href="category-5.html">
+     Дизайнерские
+     <br/>
+     решения
+    </a>
+    <a class="site-header__nav-link" href="category-6.html">
+     Бытовая
+     <br/>
+     техника
+    </a>
+    <a class="site-header__nav-link site-header__nav-link--sale" href="category-7.html">
+     <span class="site-header__sale-icon">
+      %
+     </span>
+     Распродажа
+    </a>
+   </nav>
+   <div class="site-header__shadow">
+   </div>
+  </header>
+  <main class="account-page">
+   <h1>
+    Избранное
+   </h1>
+   <section id="favorites-page">
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="layout-container site-footer__main">
+    <div class="site-footer__brand">
+     <span class="site-footer__logo">
+      <img alt="" class="site-footer__logo-symbol" src="assets/logo-tbm-white.svg"/>
+      <img alt="ТБМ" class="site-footer__logo-wordmark" src="assets/text-tbm-white.svg"/>
+     </span>
+     <div class="site-footer__social-block">
+      <span class="site-footer__social-label">
+       Мы в соцсетях:
+      </span>
+      <div class="site-footer__social">
+       <img alt="ВКонтакте" src="assets/Social Icons.svg"/>
+       <img alt="Telegram" src="assets/Social Icons (1).svg"/>
+       <img alt="YouTube" src="assets/Social Icons (2).svg"/>
+      </div>
+     </div>
+     <div class="site-footer__location">
+      <span class="site-footer__city">
+       Москва:
+      </span>
+      <a class="site-footer__phone" href="tel:+74959954039">
+       8 (495) 995 40 39
+      </a>
+     </div>
+    </div>
+    <div>
+     <a>
+      Видеоканал ТБМ
+     </a>
+     <a>
+      Сертификаты
+     </a>
+     <a>
+      Технические каталоги
+     </a>
+     <a>
+      Аукцион
+     </a>
+     <a>
+      Гарантийные обязательства
+     </a>
+     <a>
+      Политика в отношении обработки персональных данных
+     </a>
+    </div>
+    <div>
+     <a>
+      Политика cookies
+     </a>
+     <a>
+      Специальная оценка условий труда
+     </a>
+    </div>
+    <div>
+     <a>
+      Отзывы о работе
+     </a>
+     <a>
+      Обратная связь
+     </a>
+     <a>
+      Правила по рекламации
+     </a>
+     <a>
+      Правила возврата товара
+     </a>
+     <img class="site-footer__wiki" src="assets/wikipro 1.png"/>
+    </div>
+   </div>
+   <div class="site-footer__bottom">
+    <div class="layout-container">
+     © Компания «ТБМ» · 1993–2025
+    </div>
+   </div>
+   <div class="layout-container">
+    <a href="store.html" data-admin-link hidden style="color:inherit">
+     Каталог и управление товарами
+    </a>
+   </div>
+      <div class="layout-container"><a href="buyers.html">Покупателям: доставка, калькуляторы и советы</a></div>
+  </footer>
+  <script src="js/validation.js">
+  </script>
+  <script src="js/account.js">
+  </script>
+   <script src="js/listing-data.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>

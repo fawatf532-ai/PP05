@@ -1,0 +1,122 @@
+.account-page {
+    max-width: 1200px;
+    margin: 32px auto;
+    padding: 16px;
+}
+.account-page a, .account-form button, .cart-row button {
+    color: #008e99;
+}
+.account-dialog {
+    border: 0;
+    border-radius: 16px;
+    padding: 28px;
+    width: min(400px, calc(100% - 32px));
+    box-sizing: border-box;
+}
+.account-dialog::backdrop {
+    background: #0007;
+}
+.account-form {
+    display: grid;
+    gap: 14px;
+    max-width: 420px;
+    margin: 20px auto;
+}
+.account-form h2 {
+    margin: 0;
+}
+.account-form label {
+    display: grid;
+    gap: 5px;
+}
+.account-form input {
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.account-form button, .cart-row button {
+    border: 0;
+    border-radius: 8px;
+    padding: 10px;
+    cursor: pointer;
+}
+.account-form .account-submit {
+    background: #ef801b;
+    color: white;
+}
+.account-close {
+    float: right;
+    cursor: pointer;
+    border: 0;
+    background: transparent;
+    font-size: 24px;
+}
+.cart-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px 0;
+    border-bottom: 1px solid #ddd;
+}
+[data-cart] {
+    cursor: pointer;
+}
+@media (max-width: 600px) {
+    .account-dialog {
+        display: none;
+    }
+    .account-page {
+        margin: 12px auto;
+    }
+}
+.product-card__image {
+    position: relative;
+}
+.favorite-toggle {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    border: 0;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    background: white;
+    color: #ef801b;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    z-index: 2;
+}
+/* Keep the footer at the bottom on short account pages. */
+body.account-layout {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+}
+.account-layout > .site-header,
+.account-layout > .site-footer {
+    flex-shrink: 0;
+}
+.account-layout > .account-page {
+    flex: 1 0 auto;
+    width: calc(100% - 32px);
+}
+.account-layout > .site-footer {
+    margin-top: auto;
+}
+.account-form__error {
+    display: block;
+    color: #b42318;
+    font-size: 12px;
+}
+.account-form input[aria-invalid="true"] {
+    border: 1px solid #b42318;
+}
+
+[hidden] {
+    display: none !important;
+}

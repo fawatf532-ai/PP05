@@ -1,0 +1,76 @@
+
+.shop-tools { margin: 24px auto; padding: 20px; border: 1px solid #d6e1e4; border-radius: 12px; background: #f5f8f9; color: #23343d; }
+.shop-tools h2 { font-size: 22px; margin: 0 0 12px; }
+.shop-tools__fields { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+.shop-tools label { display: grid; gap: 5px; font-size: 14px; }
+.shop-tools input, .shop-tools select, .shop-tools button, .shop-tools a { padding: 9px 12px; border: 1px solid #aebfc5; border-radius: 6px; font: inherit; }
+.shop-tools button, .shop-tools a { cursor: pointer; color: #006d72; background: white; }
+.shop-tools table { border-collapse: collapse; width: 100%; }
+.shop-tools td, .shop-tools th { text-align: left; padding: 8px; border-bottom: 1px solid #d6e1e4; }
+.shop-tools p { margin: 10px 0; }
+.shop-tools a { display: inline-block; text-decoration: none; }
+
+/* Форма добавления и редактирования карточки товара в административной панели. */
+.store-product-form {
+    max-width: 760px;
+    padding: 22px;
+    border: 1px solid #d6e1e4;
+    border-radius: 12px;
+    background: #fff;
+}
+.store-product-form select,
+.store-product-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 12px;
+    border: 1px solid #aebfc5;
+    border-radius: 8px;
+    font: inherit;
+}
+.store-product-form__characteristics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 8px 0;
+    padding: 16px;
+    border: 1px solid #d6e1e4;
+    border-radius: 8px;
+}
+.store-product-form__characteristics legend {
+    padding: 0 6px;
+    font-weight: 600;
+}
+.store-product-form__characteristics label {
+    display: grid;
+    gap: 5px;
+}
+.store-product-form__characteristics label:last-child {
+    grid-column: 1 / -1;
+}
+.store-product-form__preview {
+    max-width: 180px;
+    max-height: 150px;
+    object-fit: contain;
+    border: 1px solid #d6e1e4;
+    border-radius: 8px;
+}
+.store-product-form__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.store-product-form__actions button {
+    padding: 10px 16px;
+    border: 1px solid #aebfc5;
+    border-radius: 8px;
+    background: #f5f8f9;
+    cursor: pointer;
+}
+@media (max-width: 600px) {
+    .store-product-form__characteristics {
+        grid-template-columns: 1fr;
+    }
+    .store-product-form__characteristics label:last-child {
+        grid-column: auto;
+    }
+}
